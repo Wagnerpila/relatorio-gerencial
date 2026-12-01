@@ -172,6 +172,23 @@ class Planilha:
 
         def e_alvo(ident: str) -> bool:
             return unquote(str(ident)).replace("\\", "/").lower() in alvos
+
+        # Reserva: a planilha foi movida de pasta no SharePoint/OneDrive. Aceita o mesmo
+        # nome de arquivo desde que esteja no MESMO site (nunca uma cópia em Downloads).
+        base_url = self.url.lower().split("/documents/")[0] + "/" if "/documents/" in self.url.lower() else ""
+
+        def e_movida(ident: str) -> bool:
+            s = unquote(str(ident)).replace("\\", "/").lower()
+            return bool(base_url) and s.startswith(base_url) and s.rsplit("/", 1)[-1] == nome
+
+        def corrigir_link(ident: str) -> None:
+            novo = unquote(str(ident))
+            loc = ler_local()
+            loc["planilha_url"] = novo
+            gravar_local(loc)
+            self.url = normalizar_url(novo)
+
+        movida = None
         try:
             rot = pythoncom.GetRunningObjectTable()
             ctx = pythoncom.CreateBindCtx(0)
@@ -180,19 +197,29 @@ class Planilha:
                     dn = mk.GetDisplayName(ctx, None)
                 except pywintypes.com_error:
                     continue
-                if e_alvo(dn):
+                if e_alvo(dn) or (movida is None and e_movida(dn)):
                     obj = rot.GetObject(mk).QueryInterface(pythoncom.IID_IDispatch)
                     wb = win32.Dispatch(obj)
-                    return tentar(lambda: wb.Application), wb
+                    if e_alvo(dn):
+                        return tentar(lambda: wb.Application), wb
+                    movida = (dn, wb)
+            if movida:
+                corrigir_link(movida[0])
+                wb = movida[1]
+                return tentar(lambda: wb.Application), wb
         except pywintypes.com_error:
             pass
         try:
             xl = win32.GetActiveObject("Excel.Application")
         except pywintypes.com_error:
             return None
-        for wb in tentar(lambda: list(xl.Workbooks)):
-            fn = str(tentar(lambda: wb.FullName))
+        livros = [(str(tentar(lambda: wb.FullName)), wb) for wb in tentar(lambda: list(xl.Workbooks))]
+        for fn, wb in livros:
             if e_alvo(fn):
+                return xl, wb
+        for fn, wb in livros:
+            if e_movida(fn):
+                corrigir_link(fn)
                 return xl, wb
         return None
 

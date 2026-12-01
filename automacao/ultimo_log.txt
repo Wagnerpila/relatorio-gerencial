@@ -1,10 +1,10 @@
-[29/11/2026 13:23:32] Leitura dos Power BI do painel
-Semana de referência: NOV: 23/11 00:00 a 29/11 13:23
-Período gravado (acumulado do mês): NOV: 01/11 00:00 a 29/11 13:23
-[OK] Painel (NOV): extra 'Qualidade do registro de notas – Turno (MRC)': 10 tabela(s), print ok
-[OK] Painel (NOV): extra 'Retorno de Informação – notas sem RI': 2 tabela(s), print ok
-[OK] Painel (NOV): extra 'Matriz de Conhecimento – Status geral': 4 tabela(s), print ok
-[OK] Painel (NOV): extra 'Teste': 2 tabela(s), print ok
-Saída: C:\Users\wagte\AppData\Local\Temp\extras_gma_20261129_132332.tsv
-[29/11/2026 13:24:27] Painel: C:\Users\wagte\OneDrive - Klabin\Painel GMA 2026.html
-[29/11/2026 13:24:29] Painel: D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\painel\Painel GMA 2026.html
+[01/12/2026 06:24:09] Início pelo botão
+[01/12/2026 06:24:10] Traceback (most recent call last):
+  File "D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\executar.py", line 203, in main
+    pl = P.Planilha().abrir(somente_leitura=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\planilha.py", line 247, in abrir
+    raise RuntimeError("Não consegui abrir a planilha:\n" + "\n".join(erros))
+RuntimeError: Não consegui abrir a planilha:
+link do SharePoint: (-2147352567, 'Exceção.', (0, 'Microsoft Excel', "O Microsoft Excel não pode acessar o arquivo 'https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx'. Há várias razões possíveis:\r\n\r\n• O nome do arquivo ou caminho não existe.\r\n• O arquivo está sendo usado por outro programa.\r\n• A pasta de trabalho que você está tentando salvar tem o mesmo nome de outra \r\npasta de trabalho aberta no momento.", 'xlmain11.chm', 0, -2146827284), None)
+
