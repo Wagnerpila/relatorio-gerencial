@@ -1,10 +1,127 @@
-[01/12/2026 06:24:09] Início pelo botão
-[01/12/2026 06:24:10] Traceback (most recent call last):
-  File "D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\executar.py", line 203, in main
-    pl = P.Planilha().abrir(somente_leitura=True)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\planilha.py", line 247, in abrir
-    raise RuntimeError("Não consegui abrir a planilha:\n" + "\n".join(erros))
-RuntimeError: Não consegui abrir a planilha:
-link do SharePoint: (-2147352567, 'Exceção.', (0, 'Microsoft Excel', "O Microsoft Excel não pode acessar o arquivo 'https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx'. Há várias razões possíveis:\r\n\r\n• O nome do arquivo ou caminho não existe.\r\n• O arquivo está sendo usado por outro programa.\r\n• A pasta de trabalho que você está tentando salvar tem o mesmo nome de outra \r\npasta de trabalho aberta no momento.", 'xlmain11.chm', 0, -2146827284), None)
-
+[01/12/2026 06:34:39] Início pelo botão
+[01/12/2026 06:34:39] Planilha: Excel aberto pelo usuário
+[01/12/2026 06:34:40] Captura: C:\Users\wagte\AppData\Local\Programs\Python\Python311\python.exe D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\atualizar.py --inicio 2026-11-30 --fim 2026-12-01 --saida C:\Users\wagte\AppData\Local\Temp\resultado_gma_20261201_063440.tsv
+Semana de referência: NOV: 30/11 00:00 a 30/11 23:59 | DEZ: 01/12 00:00 a 01/12 06:34
+Período gravado (acumulado do mês): NOV: 01/11 00:00 a 30/11 23:59 | DEZ: 01/12 00:00 a 01/12 06:34
+[OK] PMAD COMUM (NOV): disp_PMAD Comum -> 1 valor(es)
+[OK] PMAD COMUM (DEZ): disp_PMAD Comum -> 1 valor(es)
+[OK] PMAD L1 (NOV): disp_PMAD L1 -> 1 valor(es)
+[OK] PMAD L1 (DEZ): disp_PMAD L1 -> 1 valor(es)
+[OK] PMAD L2 (NOV): disp_PMAD L2 -> 1 valor(es)
+[OK] PMAD L2 (DEZ): disp_PMAD L2 -> 1 valor(es)
+[OK] PMAD L3 (NOV): disp_PMAD L3 -> 1 valor(es)
+[OK] PMAD L3 (DEZ): disp_PMAD L3 -> 1 valor(es)
+[OK] PMAD L4 (NOV): disp_PMAD L4 -> 1 valor(es)
+[OK] PMAD L4 (DEZ): disp_PMAD L4 -> 1 valor(es)
+[OK] PMAD L5 (NOV): disp_PMAD L5 -> 1 valor(es)
+[OK] PMAD L5 (DEZ): disp_PMAD L5 -> 1 valor(es)
+[OK] PMAD L6 (NOV): disp_PMAD L6 -> 1 valor(es)
+[OK] PMAD L6 (DEZ): disp_PMAD L6 -> 1 valor(es)
+[OK] PMAD L7 (NOV): disp_PMAD L7 -> 1 valor(es)
+[OK] PMAD L7 (DEZ): disp_PMAD L7 -> 1 valor(es)
+[OK] DIG. HW (NOV): disp_Dig. Euca -> 1 valor(es)
+[OK] DIG. HW (DEZ): disp_Dig. Euca -> 1 valor(es)
+[OK] DIG. SW (NOV): disp_Dig. Pinus -> 1 valor(es)
+[OK] DIG. SW (DEZ): disp_Dig. Pinus -> 1 valor(es)
+[OK] BRANQ. HW (NOV): disp_Branq. Euca -> 1 valor(es)
+[OK] BRANQ. HW (DEZ): disp_Branq. Euca -> 1 valor(es)
+[OK] BRANQ. SW (NOV): disp_Branq. Pinus -> 1 valor(es)
+[OK] BRANQ. SW (DEZ): disp_Branq. Pinus -> 1 valor(es)
+[OK] BCTMP (NOV): disp_BCTMP -> 1 valor(es)
+[OK] BCTMP (DEZ): disp_BCTMP -> 1 valor(es)
+[OK] DIG. KRAFT1 (NOV): disp_Dig 3 -> 1 valor(es)
+[OK] DIG. KRAFT1 (DEZ): disp_Dig 3 -> 1 valor(es)
+[OK] L KRAFT1 (NOV): disp_L Kraft 1 -> 1 valor(es)
+[OK] L KRAFT1 (DEZ): disp_L Kraft 1 -> 1 valor(es)
+[OK] DIG. KRAFT2 (NOV): disp_Dig 4 -> 1 valor(es)
+[OK] DIG. KRAFT2 (DEZ): disp_Dig 4 -> 1 valor(es)
+[OK] L KRAFT2  (NOV): disp_L Kraft 2 -> 1 valor(es)
+[OK] L KRAFT2  (DEZ): disp_L Kraft 2 -> 1 valor(es)
+[OK] EVAP. 1 (NOV): disp_Evap. 1 -> 1 valor(es)
+[OK] EVAP. 1 (DEZ): disp_Evap. 1 -> 1 valor(es)
+[OK] EVAP. 2 (NOV): disp_Evap. 2 -> 1 valor(es)
+[OK] EVAP. 2 (DEZ): disp_Evap. 2 -> 1 valor(es)
+[OK] CDR 1 (NOV): disp_CDR1 -> 1 valor(es)
+[OK] CDR 1 (DEZ): disp_CDR1 -> 1 valor(es)
+[OK] CDR 2 (NOV): disp_CDR 2 -> 1 valor(es)
+[OK] CDR 2 (DEZ): disp_CDR 2 -> 1 valor(es)
+[OK] CAUST. 1 (NOV): disp_Caust. 1 -> 1 valor(es)
+[OK] CAUST. 1 (DEZ): disp_Caust. 1 -> 1 valor(es)
+[OK] CAUST. 2 (NOV): disp_Caust. 2 -> 1 valor(es)
+[OK] CAUST. 2 (DEZ): disp_Caust. 2 -> 1 valor(es)
+[OK] FORNO CAL 1 (NOV): disp_Forno Cal 1 -> 1 valor(es)
+[OK] FORNO CAL 1 (DEZ): disp_Forno Cal 1 -> 1 valor(es)
+[OK] FORNO CAL 2 (NOV): disp_Forno Cal 2 -> 1 valor(es)
+[OK] FORNO CAL 2 (DEZ): disp_Forno Cal 2 -> 1 valor(es)
+[OK] FORNO CAL 3 (NOV): disp_Forno Cal 3 -> 1 valor(es)
+[OK] FORNO CAL 3 (DEZ): disp_Forno Cal 3 -> 1 valor(es)
+[OK] CDF 1 (NOV): disp_CDF1 -> 1 valor(es)
+[OK] CDF 1 (DEZ): disp_CDF1 -> 1 valor(es)
+[OK] CDF 2 (NOV): disp_CDF 2 -> 1 valor(es)
+[OK] CDF 2 (DEZ): disp_CDF 2 -> 1 valor(es)
+[OK] TG 1 (NOV): disp_TG1 -> 1 valor(es)
+[OK] TG 1 (DEZ): disp_TG1 -> 1 valor(es)
+[OK] TG 2 (NOV): disp_TG2 -> 1 valor(es)
+[OK] TG 2 (DEZ): disp_TG2 -> 1 valor(es)
+[OK] TG 3 (NOV): disp_TG3 -> 1 valor(es)
+[OK] TG 3 (DEZ): disp_TG3 -> 1 valor(es)
+[OK] ETA (NOV): disp_ETA -> 1 valor(es)
+[OK] ETA (DEZ): disp_ETA -> 1 valor(es)
+[OK] ETE (NOV): disp_ETE -> 1 valor(es)
+[OK] ETE (DEZ): disp_ETE -> 1 valor(es)
+[OK] Dióxido de Cloro (NOV): disp_Dioxido Cloro -> 1 valor(es)
+[OK] Dióxido de Cloro (DEZ): disp_Dioxido Cloro -> 1 valor(es)
+[OK] Gaseificação (NOV): disp_Gaseificação -> 1 valor(es)
+[OK] Gaseificação (DEZ): disp_Gaseificação -> 1 valor(es)
+[OK] Ácido Sulfúrico (NOV): disp_Ac. Sulfurico -> 1 valor(es)
+[OK] Ácido Sulfúrico (DEZ): disp_Ac. Sulfurico -> 1 valor(es)
+[OK] Sulfato de Potássio (NOV): disp_Sulfato -> 1 valor(es)
+[OK] Sulfato de Potássio (DEZ): disp_Sulfato -> 1 valor(es)
+[OK] Tall Oil (NOV): disp_Tall Oil -> 1 valor(es)
+[OK] Tall Oil (DEZ): disp_Tall Oil -> 1 valor(es)
+[OK] Gestão Notas  (NOV): notas_emitidas -> 4 valor(es)
+[OK] Gestão Notas  (DEZ): notas_emitidas -> 4 valor(es)
+[OK] Gestão Notas  (NOV): notas_encerradas -> 4 valor(es)
+[OK] Gestão Notas  (DEZ): notas_encerradas -> 4 valor(es)
+[OK] Notas Pendentes (NOV): pendentes_mii -> 12 valor(es)
+[OK] Notas Pendentes (DEZ): pendentes_mii -> 12 valor(es)
+[OK] Ocorrências disponibilidade (NOV): 39 ocorrência(s) em 14 aba(s); sem aba na planilha: Cortadeira 57, Cortadeira 58, Máquina de Papel - MP 27, Máquina de Papel - MP 28, Máquina de Secagem - MC 25, Rebobinadeira - 69
+[OK] Ocorrências disponibilidade (DEZ): 0 ocorrência(s) em 0 aba(s)
+[OK] Acidentes (NOV): 0 acidente(s) ASA/PS/ACA nas áreas GMA
+[OK] Acidentes (DEZ): 0 acidente(s) ASA/PS/ACA nas áreas GMA
+[OK] Backlog (NOV): backlog_MFIP -> 5 valor(es)
+[OK] Backlog (DEZ): backlog_MFIP -> 5 valor(es)
+[OK] Backlog (NOV): backlog_MREC -> 5 valor(es)
+[OK] Backlog (DEZ): backlog_MREC -> 5 valor(es)
+[OK] Backlog (NOV): backlog_MUPQ -> 5 valor(es)
+[OK] Backlog (DEZ): backlog_MUPQ -> 5 valor(es)
+[OK] Backlog (NOV): backlog_TURNO -> 5 valor(es)
+[OK] Backlog (DEZ): backlog_TURNO -> 5 valor(es)
+[OK] RI (NOV): RI MFIP = 99.20% (semanas: S45: 87/87=100%, S46: 178/180=99%, S47: 186/187=99%, S48: 195/198=98%, S49: 27/27=100%)
+[OK] RI (NOV): RI MREC = 100.00% (semanas: S45: 38/38=100%, S46: 81/81=100%, S47: 72/72=100%, S48: 83/83=100%, S49: 12/12=100%)
+[OK] RI (NOV): RI MUPQ = 99.50% (semanas: S45: 36/36=100%, S46: 70/70=100%, S47: 34/34=100%, S48: 84/86=98%)
+[OK] RI (NOV): RI TURN = 98.40% (semanas: S45: 399/407=98%, S46: 338/344=98%, S47: 325/336=97%, S48: 367/371=99%, S49: 58/58=100%)
+[ERRO] RI (DEZ): RI MFIP: dados semanais não encontrados
+[ERRO] RI (DEZ): RI MREC: dados semanais não encontrados
+[ERRO] RI (DEZ): RI MUPQ: dados semanais não encontrados
+[ERRO] RI (DEZ): RI TURN: dados semanais não encontrados
+[PENDENTE] Horas Extras (DEZ): Não há dados de HE no Power BI de Notas nem nos demais relatórios mapeados. Informar a fonte (SAP/RH).
+[PENDENTE] Custos Distr GMA (DEZ): O Power BI de Notas não tem valores de custo. Informar o relatório de custos (Controladoria, contas 999).
+[PENDENTE] Card's (DEZ): Link é Power Apps (sem API de dados).
+[PENDENTE] Ações no Plak (DEZ): Relatório 'plak' acessível (fGenuPlak: status, responsável, unidade). Falta a regra responsável -> área GMA.
+[PENDENTE] Desvio de ponto (DEZ): Sem acesso nesta máquina (relatório Acompanhamento HEs PUMA). No PC do colaborador: rodar DESCOBRIR.bat e mapear.py.
+[PENDENTE] Treinamentos (DEZ): Relatório 'treinamentos' acessível (FluxoMatriz: tipo, unidade org., GAP). Falta a regra unidade org. -> área GMA e a contagem de pendentes.
+[PENDENTE] Histórico de equipamentos (DEZ): Relatório 'historico_equip' acessível. Falta definir quais indicadores entram na aba.
+[OK] Painel (DEZ): extra 'Qualidade do registro de notas – Turno (MRC)': 10 tabela(s), print ok
+[OK] Painel (DEZ): extra 'Retorno de Informação – notas sem RI': 2 tabela(s), print ok
+[OK] Painel (DEZ): extra 'Matriz de Conhecimento – Status geral': 4 tabela(s), print ok
+[OK] Painel (DEZ): extra 'Teste': 2 tabela(s), print ok
+Saída: C:\Users\wagte\AppData\Local\Temp\resultado_gma_20261201_063440.tsv
+[01/12/2026 06:40:24] Gravando (2026-11) em: pasta sincronizada do OneDrive (C:\Users\wagte\AppData\Local\Temp\automacao_gma\Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx)
+[01/12/2026 06:40:24] Backup: D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\backups\20261201_064024_Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx
+[01/12/2026 06:40:29] Concluído (2026-11): {'ok': 90, 'pend': 0, 'erro': 0} | envio ao SharePoint confirmado: True
+[01/12/2026 06:40:29] Gravando (2026-12) em: Excel aberto pelo usuário (https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório Gerencial Manutenção/Relatório de Gestão GMA 2026 - 12 Dezembro.xlsx)
+[01/12/2026 06:40:29] Backup: D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\backups\20261201_064029_Relatório de Gestão GMA 2026 - 12 Dezembro.xlsx
+[01/12/2026 06:40:37] Painel: C:\Users\wagte\OneDrive - Klabin\Relatório Gerencial Manutenção\Painel GMA 2026.html
+[01/12/2026 06:40:39] Painel: D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\painel\Painel GMA 2026.html
+[01/12/2026 06:40:40] Concluído (2026-12): {'ok': 176, 'pend': 7, 'erro': 4} | envio ao SharePoint confirmado: True

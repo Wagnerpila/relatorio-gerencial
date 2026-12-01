@@ -1,4 +1,8 @@
 {
- "planilha_url": "https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório Gerencial Manutenção/Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx",
- "planilha_local": ""
+ "planilha_url": "https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório Gerencial Manutenção/Relatório de Gestão GMA 2026 - 12 Dezembro.xlsx",
+ "planilha_local": "",
+ "planilhas_mes": {
+  "2026-11": "https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório Gerencial Manutenção/Relatório de Gestão GMA 2026 - Rev 8.2 -22-11-26.xlsx",
+  "2026-12": "https://klabin-my.sharepoint.com/personal/w_mendes_klabin_com_br/Documents/Relatório Gerencial Manutenção/Relatório de Gestão GMA 2026 - 12 Dezembro.xlsx"
+ }
 }

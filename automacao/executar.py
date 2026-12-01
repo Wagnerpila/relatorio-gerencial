@@ -70,9 +70,13 @@ class Progresso:
         try:
             import pythoncom
             pythoncom.CoInitialize()
-            achou = P.Planilha()._procurar_aberta()
-            if achou:
-                self.wb = achou[1]
+            # a planilha em que o botão foi clicado: a do mês mais recente ou outra mensal aberta
+            urls = [P.ler_local().get("planilha_url", "")] + list(reversed(P.mapa_planilhas().values()))
+            for u in dict.fromkeys(u for u in urls if u):
+                achou = P.Planilha(url=u)._procurar_aberta()
+                if achou:
+                    self.wb = achou[1]
+                    break
         except Exception:  # noqa: BLE001
             self.wb = None
 
@@ -215,9 +219,20 @@ def main() -> int:
     fim_txt = f"agora ({datetime.now():%d/%m/%Y %H:%M})" if ate_agora else f"{fim:%d/%m/%Y} 23:59"
     periodo_txt = f"{ini:%d/%m/%Y} 00:00 a " + (f"{datetime.now():%d/%m/%Y %H:%M}" if ate_agora else f"{fim:%d/%m/%Y} 23:59")
 
+    # Semana que cruza a virada do mês: cada mês recebe só os seus dias (acumulado próprio)
+    meses_txt = ""
+    if (ini.year, ini.month) != (fim.year, fim.month):
+        from atualizar import MESES_NOME_CURTO as _nm, dividir_por_mes
+        fim_real = datetime.now().replace(microsecond=0) if ate_agora else fim.replace(hour=23, minute=59, second=59)
+        meses_txt = "A semana cruza a virada do mês. Gravação separada:\n" + "\n".join(
+            f"   • {_nm(m)}: 01/{p_fim:%m} 00:00 a {p_fim:%d/%m} "
+            + ("agora" if p_fim == fim_real and ate_agora else f"{p_fim:%H:%M}")
+            for p_ini, p_fim, m in dividir_por_mes(ini, fim_real)) + "\n\n"
+
     if confirmar and msg(
             "Atualizar os dados do Power BI (acumulado do mês) na planilha do SharePoint?\n\n"
             f"Semana de referência: {ini:%d/%m/%Y} 00:00  até  {fim_txt}\n\n"
+            + meses_txt +
             "A captura roda em segundo plano e leva alguns minutos.\n"
             "Você será avisado ao final. Pode continuar usando o Excel.",
             MB_YESNO | MB_ICONQ) != IDYES:
@@ -239,22 +254,51 @@ def main() -> int:
     texto = saida.read_text(encoding="utf8")
     sessao_expirada = "GERAL\t\t\t" in texto and "SEM_ACESSO" in texto
 
-    # 3) Gravar na planilha
+    # 3) Gravar: uma planilha por mês. Os dados do mês M vão para a planilha de M e para as
+    #    planilhas dos meses seguintes do mesmo ano (que guardam o histórico do ano todo).
+    criadas = []
     try:
-        prog(0.87, "Gravando os valores na planilha…")
-        pl = P.Planilha().abrir()
-        escrever_log(f"Gravando em: {pl.origem} ({pl.wb.FullName})")
-        bk = pl.backup()
-        escrever_log(f"Backup: {bk}")
-        cont = P.aplicar_resultado(pl.wb, str(saida), periodo_txt, socket.gethostname())
-        prog(0.93, "Gerando o painel de apresentação…")
-        painel_ok = atualizar_painel(pl)
-        # estado final gravado na própria pasta (fica salvo também quando a planilha não estava aberta)
-        P.tentar(P.mostrar_progresso, pl.wb, 1.0,
-                 f"✔ Atualizado em {datetime.now():%d/%m/%Y %H:%M} · {cont['ok']} valores · "
-                 f"{cont['pend']} pendentes · {cont['erro']} erros", bool(cont["erro"]), vezes=10)
-        pl.fechar(salvar=True)
-        escrever_log(f"Concluído: {cont} | envio ao SharePoint confirmado: {pl.confirmado}")
+        from atualizar import dividir_por_mes
+        fim_real = datetime.now().replace(microsecond=0) if ate_agora else fim.replace(hour=23, minute=59, second=59)
+        partes = [(P.chave_mes(a.year, a.month), m, a, b) for a, b, m in dividir_por_mes(ini, fim_real)]
+        prog(0.86, "Conferindo a planilha do mês…")
+        for k, m, a, b in partes:
+            _, nova = P.garantir_planilha_mes(a.year, a.month, log=escrever_log)
+            if nova:
+                criadas.append(f"{P.MESES_TITULO[a.month - 1]}/{a.year}")
+        mapa = P.mapa_planilhas()
+        ultima = max(mapa)
+        cab, *corpo = texto.splitlines()
+        sigla_chave = {m: k for k, m, _, _ in partes}
+        alvos = [k for k in mapa if k >= partes[0][0] and k[:4] == partes[0][0][:4]]  # mesmo ano
+        cont = {"ok": 0, "pend": 0, "erro": 0}
+        confirmados = []
+        for i, alvo in enumerate(alvos):
+            # linhas dos meses <= alvo; linhas sem mês reconhecido (ex.: GERAL) vão para a última planilha
+            sel = [ln for ln in corpo
+                   if (sigla_chave.get(ln.split("\t")[3] if ln.count("\t") >= 3 else "") or ultima) <= alvo]
+            arq = saida.with_name(f"{saida.stem}_{alvo}.tsv")
+            arq.write_text("\n".join([cab] + sel) + "\n", encoding="utf8")
+            parte = max((p for p in partes if p[0] <= alvo), key=lambda p: p[0])
+            per_txt = periodo_txt if parte is partes[-1] else \
+                f"{parte[2]:%d/%m/%Y %H:%M} a {parte[3]:%d/%m/%Y %H:%M}"
+            prog(0.87 + 0.08 * i / len(alvos), f"Gravando na planilha de {alvo}…")
+            pl = P.Planilha(url=mapa[alvo]).abrir()
+            escrever_log(f"Gravando ({alvo}) em: {pl.origem} ({pl.wb.FullName})")
+            escrever_log(f"Backup: {pl.backup()}")
+            c = P.aplicar_resultado(pl.wb, str(arq), per_txt, socket.gethostname())
+            if alvo == ultima:
+                cont = c   # contagem exibida = planilha do mês mais recente
+                prog(0.95, "Gerando o painel de apresentação…")
+                atualizar_painel(pl)
+            P.tentar(P.mostrar_progresso, pl.wb, 1.0,
+                     f"✔ Atualizado em {datetime.now():%d/%m/%Y %H:%M} · {c['ok']} valores · "
+                     f"{c['pend']} pendentes · {c['erro']} erros", bool(c["erro"]), vezes=10)
+            pl.fechar(salvar=True)
+            confirmados.append(pl.confirmado)
+            arq.unlink(missing_ok=True)
+            escrever_log(f"Concluído ({alvo}): {c} | envio ao SharePoint confirmado: {pl.confirmado}")
+        pl.confirmado = False if False in confirmados else pl.confirmado
     except Exception as e:  # noqa: BLE001
         escrever_log(traceback.format_exc())
         prog(None, f"✖ Falhou ao gravar ({datetime.now():%d/%m %H:%M}). Veja ultimo_log.txt", erro=True)
@@ -268,6 +312,9 @@ def main() -> int:
             "Outra opção: feche a planilha no Excel desktop e use o botão pelo Excel na web.", MB_ICONWARN)
         return 0
     extra = "\n\nA sessão Microsoft expirou: execute LOGIN.bat e clique de novo." if sessao_expirada else ""
+    if criadas:
+        extra += ("\n\nNova planilha criada para " + ", ".join(criadas) + " na pasta do OneDrive "
+                  "(Relatório Gerencial Manutenção). A partir de agora use o botão nela.")
     msg("Atualização concluída e salva na planilha do SharePoint.\n\n"
         f"Valores gravados: {cont['ok']}\n"
         f"Abas pendentes/sem acesso: {cont['pend']}\n"

@@ -42,6 +42,12 @@ def semana_corrente(agora: datetime | None = None):
     return seg, agora
 
 
+def MESES_NOME_CURTO(mes: str) -> str:
+    """'NOV' -> 'Novembro'."""
+    return ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto",
+            "Setembro", "Outubro", "Novembro", "Dezembro"][MESES.index(mes)]
+
+
 def dividir_por_mes(ini: datetime, fim: datetime):
     """[(inicio, fim, 'NOV'), (inicio, fim, 'DEZ')] quando o período cruza meses."""
     partes = []

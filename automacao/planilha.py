@@ -182,9 +182,14 @@ class Planilha:
             return bool(base_url) and s.startswith(base_url) and s.rsplit("/", 1)[-1] == nome
 
         def corrigir_link(ident: str) -> None:
+            # Atualiza só as entradas que apontavam para ESTE arquivo (mesmo nome)
             novo = unquote(str(ident))
             loc = ler_local()
-            loc["planilha_url"] = novo
+            if normalizar_url(loc.get("planilha_url", "")).rsplit("/", 1)[-1].lower() == nome:
+                loc["planilha_url"] = novo
+            for k, u in (loc.get("planilhas_mes") or {}).items():
+                if normalizar_url(u).rsplit("/", 1)[-1].lower() == nome:
+                    loc["planilhas_mes"][k] = novo
             gravar_local(loc)
             self.url = normalizar_url(novo)
 
@@ -503,6 +508,83 @@ def aplicar_resultado(wb, arq_tsv: str, periodo_txt: str, computador: str) -> di
     return cont
 
 
+# --------------------------------------------------------------------------- planilha por mês
+# Uma planilha por mês na mesma pasta do OneDrive. local.json:
+#   "planilhas_mes": {"2026-11": "<link>", "2026-12": "<link>"}   e   "planilha_url" = a do mês mais recente.
+MESES_TITULO = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto",
+                "Setembro", "Outubro", "Novembro", "Dezembro"]
+
+
+def chave_mes(ano: int, mes: int) -> str:
+    return f"{ano}-{mes:02d}"
+
+
+def mapa_planilhas() -> dict:
+    """{'2026-11': link, ...}. Sem mapa ainda: a planilha configurada é a do mês da Capa (ou do mês atual)."""
+    loc = ler_local()
+    mapa = dict(loc.get("planilhas_mes") or {})
+    if not mapa and loc.get("planilha_url"):
+        hoje = datetime.now()
+        mapa[chave_mes(hoje.year, hoje.month)] = normalizar_url(loc["planilha_url"])
+    return dict(sorted(mapa.items()))
+
+
+def nome_planilha_mes(ano: int, mes: int) -> str:
+    return f"Relatório de Gestão GMA {ano} - {mes:02d} {MESES_TITULO[mes - 1]}.xlsx"
+
+
+def garantir_planilha_mes(ano: int, mes: int, log=print) -> tuple[str, bool]:
+    """Link da planilha do mês. Se não existir, cria copiando a do mês anterior mais recente
+    (mesma pasta do OneDrive), troca a Capa!A24 para o mês novo e registra em local.json.
+    Retorna (link, criada_agora)."""
+    mapa = mapa_planilhas()
+    k = chave_mes(ano, mes)
+    if k in mapa:
+        return mapa[k], False
+    anteriores = [x for x in mapa if x < k]
+    if not anteriores:
+        raise RuntimeError(f"Não há planilha anterior a {MESES_TITULO[mes - 1]}/{ano} para copiar.")
+    url_base = mapa[anteriores[-1]]
+    origem = caminho_sincronizado(url_base)
+    if origem is None:
+        raise RuntimeError(f"A planilha {url_base.rsplit('/', 1)[-1]} não está na pasta sincronizada do OneDrive.")
+    nome = nome_planilha_mes(ano, mes)
+    destino = origem.parent / nome
+    url = url_base.rsplit("/", 1)[0] + "/" + nome
+    if not destino.exists():
+        base = Planilha(url=url_base)
+        pythoncom.CoInitialize()
+        aberta = base._procurar_aberta()
+        if aberta:   # aberta no Excel: o arquivo fica travado; copia o que está no Excel
+            tentar(aberta[1].SaveCopyAs, str(destino))
+        else:
+            shutil.copyfile(origem, destino)
+        log(f"Planilha do mês criada: {destino}")
+    # prepara a cópia para o mês novo
+    pl = Planilha(url=url).abrir()
+    try:
+        tentar(setattr, pl.wb.Worksheets("Capa").Range("A24"), "Value", f"{MESES_TITULO[mes - 1]} {ano}")
+        ws = garantir_aba_controle(pl.wb)
+        tentar(ws.Range("B4:B5").ClearContents)
+        tentar(ws.Range("B6:B7").ClearContents)
+        tentar(ws.Range("A11:E3000").ClearContents)
+        if str(tentar(lambda: ws.Range("B8").Value) or "").strip():
+            tentar(setattr, ws.Range("B8"), "Value", ano)
+        tentar(mostrar_progresso, pl.wb, None,
+               f"Planilha de {MESES_TITULO[mes - 1]}/{ano} criada em {datetime.now():%d/%m/%Y %H:%M}")
+    finally:
+        pl.fechar(salvar=True)
+    loc = ler_local()
+    loc.setdefault("planilhas_mes", {})
+    loc["planilhas_mes"].update(mapa)
+    loc["planilhas_mes"][k] = url
+    loc["planilhas_mes"] = dict(sorted(loc["planilhas_mes"].items()))
+    if k == max(loc["planilhas_mes"]):
+        loc["planilha_url"] = url
+    gravar_local(loc)
+    return url, True
+
+
 # --------------------------------------------------------------------------- listas
 MESES_NOME = ["JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO", "JULHO", "AGOSTO",
               "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"]
@@ -517,11 +599,29 @@ def _sa(s) -> str:
 
 def _ja_existe(chave: str, textos: list[str]) -> bool:
     partes = [p.replace(" ", "").lower() for p in chave.split("|")[:2] if p]
+    def achou(p, n):
+        # "37min" pode vir colado no número da nota ("37min002000131955"): depois de
+        # letra só exige que não siga outra letra; depois de dígito, nem dígito nem letra
+        fim = r"(?![a-z])" if p[-1:].isalpha() else r"(?![0-9a-z])"
+        return re.search(r"(?<![0-9a-z])" + re.escape(_sa(p)) + fim, n)
     for t in textos:
         n = _sa(t).replace(" ", "")
-        if all(re.search(r"(?<![0-9a-z])" + re.escape(_sa(p)) + r"(?![0-9a-z])", n) for p in partes):
+        if all(achou(p, n) for p in partes):
             return True
     return False
+
+
+_PREFIXO_ITEM = re.compile(r"^\s*\d{1,2}/\d{1,2}\s*-\s*[^-(]+?(?=\s*-)")
+
+
+def formatar_item(ws, r: int, texto: str) -> None:
+    """Mesmo padrão das linhas digitadas: 'dd/mm - Área' em negrito, resto normal, altura ajustada."""
+    cel = ws.Cells(r, 2)
+    tentar(setattr, cel.Font, "Bold", False)
+    m = _PREFIXO_ITEM.match(texto)
+    if m:
+        tentar(setattr, cel.GetCharacters(1, len(m.group(0).rstrip())).Font, "Bold", True)
+    _ajustar_altura(ws, r, texto)
 
 
 def _nova_linha(ws, r_modelo: int) -> int:
@@ -537,12 +637,35 @@ def _nova_linha(ws, r_modelo: int) -> int:
 
 
 def _ajustar_altura(ws, r: int, texto: str):
+    """Altura exata da linha: o Excel não faz AutoFit em célula mesclada, então mede o texto
+    numa célula auxiliar (mesma largura total e fonte) fora da área usada e copia a altura."""
     cel = ws.Cells(r, 2)
     if not cel.WrapText:
         return
-    largura = cel.MergeArea.Width / 5.2           # ~caracteres por linha
-    linhas = max(1, -(-len(texto) // max(40, int(largura))))
-    ws.Rows(r).RowHeight = max(15, 13.5 * linhas)
+    area = cel.MergeArea
+    largura = sum(area.Columns(i).ColumnWidth for i in range(1, area.Columns.Count + 1))
+    ur = ws.UsedRange
+    col_aux = ur.Column + ur.Columns.Count + 2
+    aux = ws.Cells(r, col_aux)
+    larg_ant = ws.Columns(col_aux).ColumnWidth
+    try:
+        ws.Columns(col_aux).ColumnWidth = min(255, largura)
+        # soma de larguras em "caracteres" perde o espaçamento entre colunas: iguala em pontos
+        for _ in range(2):
+            ws.Columns(col_aux).ColumnWidth = min(255, ws.Columns(col_aux).ColumnWidth
+                                                  * area.Width / ws.Columns(col_aux).Width)
+        aux.Font.Name, aux.Font.Size = cel.Font.Name, cel.Font.Size
+        aux.WrapText = True
+        aux.Value = texto
+        m = _PREFIXO_ITEM.match(texto)
+        if m:
+            aux.GetCharacters(1, len(m.group(0).rstrip())).Font.Bold = True
+        ws.Rows(r).AutoFit()
+        altura = ws.Rows(r).RowHeight
+    finally:
+        aux.Clear()
+        ws.Columns(col_aux).ColumnWidth = larg_ant
+    ws.Rows(r).RowHeight = max(15, altura)
 
 
 def inserir_lista(ws, ancora: str, mes: str, itens: list[tuple[str, str]]) -> int:
@@ -604,7 +727,7 @@ def inserir_lista(ws, ancora: str, mes: str, itens: list[tuple[str, str]]) -> in
         else:
             r = _nova_linha(ws, ultimo)
         ws.Cells(r, 2).Value = texto
-        _ajustar_altura(ws, r, texto)
+        formatar_item(ws, r, texto)
         ultimo = max(ultimo, r)
         escritos += 1
     for r in livres:                       # sobra de "Não tivemos ocorrências" abaixo de itens reais
