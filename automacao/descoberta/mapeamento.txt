@@ -1,0 +1,244 @@
+PMAD COMUM             L6   META  META 0.99 0.99                              0.985 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD Comum'] (score 2, 3 cand.)
+PMAD COMUM             L7   REAL  REAL 0.988 0.979                           0.9988 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD Comum'] (score 2, 3 cand.)
+PMAD L1                L6   META  META 0.91 0.94                               0.94 -> -- sem correspondência --
+PMAD L1                L7   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L1'] (score 2, 5 cand.)
+PMAD L1                L8   REAL  REAL 0.963 0.947                           0.9681 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L1'] (score 2, 2 cand.)
+PMAD L2                L6   META  META 0.91 0.94                               0.94 -> -- sem correspondência --
+PMAD L2                L7   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L2'] (score 2, 5 cand.)
+PMAD L2                L8   REAL  REAL 0.947 0.969                            0.975 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L2'] (score 2, 2 cand.)
+PMAD L3                L6   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L3'] (score 2, 5 cand.)
+PMAD L3                L7   REAL  REAL 0.967 0.962                           0.9977 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L3'] (score 2, 2 cand.)
+PMAD L4                L6   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L4'] (score 2, 5 cand.)
+PMAD L4                L7   REAL  REAL 0.946 0.96                            0.9506 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L4'] (score 2, 2 cand.)
+PMAD L5                L6   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L5'] (score 2, 5 cand.)
+PMAD L5                L7   REAL  REAL 0.965 0.957                           0.9966 -> cdd0a06b | Máquinas | MedidasPrimePapel_OR.%_PAP_PR_ACM | ['maio'] (score 0, 2 cand.)
+PMAD L6                L6   META  META 0.91 0.94                               0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L6'] (score 2, 5 cand.)
+PMAD L6                L7   REAL  REAL 0.964 0.964                           0.9371 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L6'] (score 2, 2 cand.)
+PMAD L7                L6   META  META                                         0.95 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['PMAD L7'] (score 2, 5 cand.)
+PMAD L7                L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['PMAD L7'] (score 2, 5 cand.)
+DIG. HW                L6   META  META 0.99 0.99                              0.995 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Caust. 1'] (score 0, 2 cand.)
+DIG. HW                L7   REAL  REAL 0.98 0.992                                 1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+DIG. SW                L6   META  META 0.99 0.99                              0.994 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Caust. 2'] (score 0, 4 cand.)
+DIG. SW                L7   REAL  REAL 0.996 0.995                                1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+BRANQ. HW              L6   META  META 0.99 0.99                              0.997 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Sulfato'] (score 0, 2 cand.)
+BRANQ. HW              L7   REAL  REAL 0.992 0.996                            0.993 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Branq. Euca'] (score 0, 2 cand.)
+BRANQ. SW              L6   META  META 0.99 0.9900000000000001                0.997 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Sulfato'] (score 0, 2 cand.)
+BRANQ. SW              L7   REAL  REAL 0.998 0.994                           0.9637 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Branq. Pinus'] (score 0, 2 cand.)
+BCTMP                  L6   META  META 0.99 0.9900000000000001                 0.98 -> cdd0a06b | Máquinas | MedidasPrimePapel_OR.MT_PR_28 | ['janeiro'] (score 0, 5 cand.)
+BCTMP                  L7   REAL  REAL 0.983 0.987                                1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['BCTMP'] (score 2, 5 cand.)
+DIG. KRAFT1            L6   META  META 0.99 0.9900000000000001                0.997 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Sulfato'] (score 0, 2 cand.)
+DIG. KRAFT1            L7   REAL  REAL 0.996 0.995                                1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+L KRAFT1               L6   META  META 0.99 0.9900000000000001                0.997 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Sulfato'] (score 0, 2 cand.)
+L KRAFT1               L7   REAL  REAL 0.996 0.995                                1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['L Kraft 1'] (score 2, 5 cand.)
+DIG. KRAFT2            L6   META  META 0.98 0.9800000000000003                0.997 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Sulfato'] (score 0, 2 cand.)
+DIG. KRAFT2            L7   REAL  REAL 0.996 0.998                           0.9947 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Dig 4'] (score 0, 2 cand.)
+L KRAFT2               L6   META  META 0.99 0.9900000000000001                0.992 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Dioxido Cloro'] (score 0, 2 cand.)
+L KRAFT2               L7   REAL  REAL 0.996 0.995                                1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['L Kraft 2'] (score 2, 5 cand.)
+EVAP. 1                L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Evap. 1'] (score 2, 5 cand.)
+EVAP. 1                L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Evap. 1'] (score 2, 5 cand.)
+EVAP. 2                L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Evap. 2'] (score 2, 5 cand.)
+EVAP. 2                L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Evap. 2'] (score 2, 5 cand.)
+CDR 1                  L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDR1'] (score 2, 5 cand.)
+CDR 1                  L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDR1'] (score 2, 5 cand.)
+CDR 2                  L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDR 2'] (score 2, 5 cand.)
+CDR 2                  L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDR 2'] (score 2, 5 cand.)
+CAUST. 1               L6   META  META                                        0.984 -> -- sem correspondência --
+CAUST. 1               L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Caust. 1'] (score 2, 5 cand.)
+CAUST. 2               L6   META  META                                        0.984 -> -- sem correspondência --
+CAUST. 2               L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Caust. 2'] (score 2, 5 cand.)
+FORNO CAL 1            L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 1'] (score 2, 5 cand.)
+FORNO CAL 1            L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 1'] (score 2, 5 cand.)
+FORNO CAL 2            L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 2'] (score 2, 5 cand.)
+FORNO CAL 2            L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 2'] (score 2, 5 cand.)
+FORNO CAL 3            L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 3'] (score 2, 5 cand.)
+FORNO CAL 3            L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Forno Cal 3'] (score 2, 5 cand.)
+CDF 1                  L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDF1'] (score 2, 5 cand.)
+CDF 1                  L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDF1'] (score 2, 5 cand.)
+CDF 2                  L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDF 2'] (score 2, 5 cand.)
+CDF 2                  L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['CDF 2'] (score 2, 5 cand.)
+TG 1                   L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['TG1'] (score 2, 5 cand.)
+TG 1                   L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['TG1'] (score 2, 5 cand.)
+TG 2                   L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['TG2'] (score 2, 5 cand.)
+TG 2                   L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['TG2'] (score 2, 5 cand.)
+TG 3                   L6   META  META                                            1 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['TG3'] (score 2, 5 cand.)
+TG 3                   L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['TG3'] (score 2, 5 cand.)
+ETA                    L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 4, 5 cand.)
+ETA                    L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 2, 5 cand.)
+ETE                    L6   META  META                                            1 -> cdd0a06b | Página 1 | Data - dCalendario.Dia | ['setembro', '#2B9953'] (score 2, 5 cand.)
+ETE                    L7   REAL  REAL                                            1 -> cdd0a06b | Página 1 | Data - dCalendario.Dia | ['setembro', '#2B9953'] (score 2, 5 cand.)
+Dióxido de Cloro       L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 2, 5 cand.)
+Dióxido de Cloro       L7   REAL  REAL                                            1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+Gaseificação           L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 2, 5 cand.)
+Gaseificação           L7   REAL  REAL                                            1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+Ácido Sulfúrico        L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 2, 5 cand.)
+Ácido Sulfúrico        L7   REAL  REAL                                       0.9955 -> -- sem correspondência --
+Sulfato de Potássio    L6   META  META                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['ETA'] (score 2, 5 cand.)
+Sulfato de Potássio    L7   REAL  REAL                                            1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+Tall Oil               L6   META  META                                        0.944 -> 1d993a2c | (inicial) | _Medida.Efetividade | ['nov'] (score 0, 2 cand.)
+Tall Oil               L7   REAL  REAL                                            1 -> de8aff30 | (inicial) | V_OEE_APONTAMENTO_DIARIO_RESUMO.Disponibilidade1 | ['Tall Oil'] (score 2, 5 cand.)
+Acidentes              L7   MFIP  MFIP Próprios 5                                 0 -> -- sem correspondência --
+Acidentes              L8   MFIP  Terceiros 3                                     0 -> -- sem correspondência --
+Acidentes              L11  MREC  MREC Próprios                                   0 -> -- sem correspondência --
+Acidentes              L12  MREC  Terceiros 1                                     0 -> -- sem correspondência --
+Acidentes              L15  MUPQ  MUPQ Próprios 2                                 0 -> -- sem correspondência --
+Acidentes              L16  MUPQ  Terceiros 2                                     0 -> -- sem correspondência --
+Acidentes              L19  TURN  TURN Próprios 3                                 0 -> -- sem correspondência --
+Acidentes              L20  TURN  Terceiros                                       0 -> -- sem correspondência --
+Horas Extras           L7   MFIP  MFIP Previsto 55114.26                   55117.69 -> -- sem correspondência --
+Horas Extras           L8   MFIP  Real 50957.88                                   0 -> -- sem correspondência --
+Horas Extras           L11  MREC  MREC Previsto 24191.4                     25152.8 -> -- sem correspondência --
+Horas Extras           L12  MREC  Real 15415.23                                   0 -> -- sem correspondência --
+Horas Extras           L15  MUPQ  MUPQ Previsto 31554                         32808 -> -- sem correspondência --
+Horas Extras           L16  MUPQ  Real 20117.92                                   0 -> -- sem correspondência --
+Horas Extras           L19  TURN  TURN Previsto 31554                         32808 -> -- sem correspondência --
+Horas Extras           L20  TURN  Real 25883.83                                   0 -> -- sem correspondência --
+Custos Distr GMA       L7   MFIP  MFIP PREV Materiais                       1747.73 -> -- sem correspondência --
+Custos Distr GMA       L8   MFIP  Serviços                                   537.27 -> -- sem correspondência --
+Custos Distr GMA       L11  MFIP  REAL Materiais                            1062.51 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2183868', 'Parada Corretiva Emergencial', 'Caldeira de Força 1', 'OR30-37210M5000'] (score 0, 2 cand.)
+Custos Distr GMA       L12  MFIP  Serviços                                    59.04 -> cdd0a06b | Fibras | PBI Florestal.TPC Ponderado | ['novembro', '<15%'] (score 0, 5 cand.)
+Custos Distr GMA       L19  MREC  MREC PREV Materiais                       1113.95 -> -- sem correspondência --
+Custos Distr GMA       L20  MREC  Serviços                                   804.03 -> 1d993a2c | (inicial) | _Medida.Enc | [] (score 0, 2 cand.)
+Custos Distr GMA       L23  MREC  REAL Materiais                             587.91 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2012306', 'Parada Programada Manutenção', 'Preparo de Madeira - L3', 'OR30-31131M3001'] (score 0, 2 cand.)
+Custos Distr GMA       L24  MREC  Serviços                                    49.33 -> cdd0a06b | Fibras | PBI Florestal.TPC Ponderado | ['novembro', '<15%'] (score 0, 5 cand.)
+Custos Distr GMA       L31  MUPQ  MUPQ PREV Materiais                        919.59 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2199976', 'Parada Corretiva Emergencial', 'Linha de Fibras Kraft 1', 'OR30-32620P3515'] (score 0, 2 cand.)
+Custos Distr GMA       L32  MUPQ  Serviços                                   420.83 -> 1d993a2c | Aguardando Ordem | Sum(V_PM_NOTA.T OM) | ['2025-10-01T16:10:18', 'M1', '', 'ABRIR JANELAS DE INSPEÇÃO'] (score 0, 3 cand.)
+Custos Distr GMA       L35  MUPQ  REAL Materiais                             411.81 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['1936765', 'Parada Corretiva Emergencial', 'Preparo de Madeira - L2', 'OR30-31121M2001'] (score 0, 2 cand.)
+Custos Distr GMA       L36  MUPQ  Serviços                                    71.18 -> cdd0a06b | Fibras | PI - Medidas.PIValorLimInfCor | ['novembro'] (score 0, 5 cand.)
+Custos Distr GMA       L43  TURN  TURN PREV Materiais                             0 -> -- sem correspondência --
+Custos Distr GMA       L44  TURN  Serviços                                    28.14 -> 1d993a2c | Aguardando Ordem | Sum(V_PM_NOTA.T OM) | ['2025-10-28T14:32:39', 'M1', '', 'ROMPIMENTO DE INFRA'] (score 0, 5 cand.)
+Custos Distr GMA       L47  TURN  REAL Materiais                                  0 -> -- sem correspondência --
+Custos Distr GMA       L48  TURN  Serviços                                     2.01 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PELV'] (score 0, 5 cand.)
+Gestão Notas           L7   MFIP  MFIP Notas emitidas 592                       470 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2128425', 'Parada Corretiva Emergencial', 'Preparo de Madeira - L3', 'OR30-31131M3001'] (score 0, 2 cand.)
+Gestão Notas           L8   MFIP  Notas encerradas 525                          477 -> -- sem correspondência --
+Gestão Notas           L11  MREC  MREC Notas emitidas 203                       278 -> cdd0a06b | Máquinas | #Medias_Total_Waste_Papeis.Desagregado | ['novembro'] (score 0, 4 cand.)
+Gestão Notas           L12  MREC  Notas encerradas 198                          196 -> 1d993a2c | Aguardando Ordem | Sum(V_PM_NOTA.T OM) | ['2025-12-13T03:30:52', 'M1', '', 'PINTURA DE IDENTIFICAÇÃO'] (score 0, 5 cand.)
+Gestão Notas           L15  MUPQ  MUPQ Notas emitidas 194                       193 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-05-18T00:00:00', '10ELET', '001000264723', 'TROCA DE ROLAMENTO 6314-C3 P/ NU-314-C3'] (score 0, 5 cand.)
+Gestão Notas           L16  MUPQ  Notas encerradas 277                          144 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-07-06T00:00:00', '10MECA', '001000287415', 'COXIN DANIFIFCADO'] (score 0, 5 cand.)
+Gestão Notas           L19  TURN  TURN Notas emitidas 1996                     1168 -> cdd0a06b | Máquinas | #Medias_Total_Waste_Papeis.Total_Waste_Papeis_Refugo | ['maio'] (score 0, 1 cand.)
+Gestão Notas           L20  TURN  Notas encerradas 1997                        1145 -> -- sem correspondência --
+Backlog                L7   MFIP  MFIP 1. Até 30 dias                           480 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['1974382', 'Parada Programada Manutenção', 'Rebobinadeira - 69', ''] (score 0, 5 cand.)
+Backlog                L8   MFIP  2. De 31 até 60 dias                          189 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-05-22T00:00:00', '20ELET', '001000267394', 'RETIFICADOR SEM PORTA DESENHO'] (score 0, 5 cand.)
+Backlog                L9   MFIP  3. De 61 até 180 dias                         486 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2027858', 'Parada Programada Manutenção', 'Preparo de Madeira - L1', 'OR30-31220M5079'] (score 0, 2 cand.)
+Backlog                L10  MFIP  4. De 181 até 365 dias                        167 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2172675', 'Parada Corretiva Emergencial', 'Preparo de Madeira - L7', 'OR30-31162M6041'] (score 0, 2 cand.)
+Backlog                L11  MFIP  5. Maior que 365 dias                          13 -> 1d993a2c | Planejamento | Sum(Notas PM.Tempo aprovação) | ['LF ROTINA ELET/INST'] (score 0, 5 cand.)
+Backlog                L14  MREC  MREC 1. Até 30 dias                           208 -> cdd0a06b | GRUE | Avg(PI - Indicadores Formulas.Valor) | [] (score 0, 5 cand.)
+Backlog                L15  MREC  2. De 31 até 60 dias                          120 -> cdd0a06b | Máquinas | Sum(dCalendarioAno.Mês) | ['abril'] (score 0, 5 cand.)
+Backlog                L16  MREC  3. De 61 até 180 dias                         219 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-04-22T00:00:00', '09FERR', '001000253272', 'FRMTRENAF292B PARA CALIBRAÇÃO'] (score 0, 5 cand.)
+Backlog                L17  MREC  4. De 181 até 365 dias                         40 -> 1d993a2c | (inicial) | Calendario.Semana do Ano | [] (score 0, 4 cand.)
+Backlog                L18  MREC  5. Maior que 365 dias                           5 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['70SPLP'] (score 0, 5 cand.)
+Backlog                L21  MUPQ  MUPQ 1. Até 30 dias                           201 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2196847', 'Parada Corretiva Emergencial', 'Máquina de Papel - MP 27', 'OR30-34115PI3955'] (score 0, 2 cand.)
+Backlog                L22  MUPQ  2. De 31 até 60 dias                           74 -> cdd0a06b | Fibras | PI - Indicadores Formulas.PIUltimoValor | ['Euca II'] (score 0, 5 cand.)
+Backlog                L23  MUPQ  3. De 61 até 180 dias                         152 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['M5'] (score 0, 3 cand.)
+Backlog                L24  MUPQ  4. De 181 até 365 dias                         62 -> cdd0a06b | Fibras | Sum(Metas.Valor) | ['janeiro'] (score 0, 5 cand.)
+Backlog                L25  MUPQ  5. Maior que 365 dias                          10 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01ISOL'] (score 0, 5 cand.)
+Backlog                L28  TURNO TURNO 1. Até 30 dias                           32 -> 1d993a2c | (inicial) | Calendario.Semana do Ano | [] (score 0, 5 cand.)
+Backlog                L29  TURNO 2. De 31 até 60 dias                            5 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['70SPLP'] (score 0, 5 cand.)
+Backlog                L30  TURNO 3. De 61 até 180 dias                          20 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['fev'] (score 0, 5 cand.)
+Backlog                L31  TURNO 4. De 181 até 365 dias                          7 -> 1d993a2c | Pendentes | Sum(Notas PM.CodRisco) | ['2025-12-11T00:00:00', '2025-12-29T00:00:00', '50INST', '001000210761'] (score 2, 5 cand.)
+Backlog                L32  TURNO 5. Maior que 365 dias                           0 -> -- sem correspondência --
+Card's                 L7   MFIP  MFIP Reduzir Entupimentos no Sistema C          0 -> -- sem correspondência --
+Card's                 L8   MFIP  Reduzir Geração de Lascas - 202                 0 -> -- sem correspondência --
+Card's                 L9   MFIP  Aumentar a confiabilidade de equipamen          0 -> -- sem correspondência --
+Card's                 L10  MFIP  Aumentar Performance do Processamento           0 -> -- sem correspondência --
+Card's                 L11  MFIP  Melhorar a qualidade do cavaco de proc          0 -> -- sem correspondência --
+Card's                 L12  MFIP  Minimizar ocorrências de príncipio de           0 -> -- sem correspondência --
+Card's                 L13  MFIP  Reduzir intervenções em analisadores d          0 -> -- sem correspondência --
+Card's                 L14  MFIP  Aumentar a Eficiência de Capacidade da          0 -> -- sem correspondência --
+Card's                 L15  MFIP  Aumentar a Eficiência de Capacidade da          0 -> -- sem correspondência --
+Card's                 L16  MFIP  Aumentar a Eficiência de Capacidade do          0 -> -- sem correspondência --
+Card's                 L17  MFIP  Viabilizar Switch Digestor 4 para FC -          0 -> -- sem correspondência --
+Card's                 L18  MFIP  Aumentar Índice de Qualidade FC/FL - 2          0 -> -- sem correspondência --
+Card's                 L19  MFIP  Atingir orçamento de Licor Branco - 21          0 -> -- sem correspondência --
+Card's                 L20  MFIP  Reduzir paradas na Extração de Cavacos          0 -> -- sem correspondência --
+Card's                 L21  MFIP  Melhorar eficiência da depuração FL -           0 -> -- sem correspondência --
+Card's                 L22  MFIP  Reduzir n° de intervenções de manutenç          0 -> -- sem correspondência --
+Card's                 L23  MFIP  Reduzir índice de corrosão nos filtros          0 -> -- sem correspondência --
+Card's                 L24  MFIP  Reduzir pequenas paradas na lavagem e           0 -> -- sem correspondência --
+Card's                 L25  MFIP  Contaminantes FC - 252                          0 -> -- sem correspondência --
+Card's                 L26  MFIP  Melhorar a estabilidade do processo de          0 -> -- sem correspondência --
+Card's                 L28  MREC  MREC 196 - Garantir disponibilidade da          0 -> -- sem correspondência --
+Card's                 L29  MREC  243 - Assegurar índices ambientais das          0 -> -- sem correspondência --
+Card's                 L31  MREC  198 - Reduzir perdas de performance da          0 -> -- sem correspondência --
+Card's                 L32  MREC  224 - Garantir qualidade de cal e lico          0 -> -- sem correspondência --
+Card's                 L33  MREC  231 - Reduzir perdas de disponibilidad          0 -> -- sem correspondência --
+Card's                 L34  MREC  233 - Reduzir perdas de disponibilidad          0 -> -- sem correspondência --
+Card's                 L36  MUPQ  MUPQ Reduzir perdas de performace da C          0 -> -- sem correspondência --
+Card's                 L37  MUPQ  Reduzir o Consumo de Ar Comprimido na           0 -> -- sem correspondência --
+Card's                 L38  MUPQ  Restaurar Condição de Base da Caldeira          0 -> -- sem correspondência --
+Card's                 L39  MUPQ  Reduzir Perdas de Performance da Calde          0 -> -- sem correspondência --
+Card's                 L40  MUPQ  Aumentar Geração de Energia - 246               0 -> -- sem correspondência --
+Card's                 L41  MUPQ  Garantir Atendimento de Outorga de Emi          0 -> -- sem correspondência --
+Card's                 L42  MUPQ  Reduzir Perdas de Produção de Dióxido           1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+Card's                 L43  MUPQ  Reduzir Perdas de Produção de Tall Oil          0 -> -- sem correspondência --
+Card's                 L44  MUPQ  Garantir Continuidade Operacional WSA           0 -> -- sem correspondência --
+Card's                 L45  MUPQ  Reduzir Perdas de Produção de SOP - 24          0 -> -- sem correspondência --
+Card's                 L46  MUPQ  Garantir Continuidade Operacional da G          0 -> -- sem correspondência --
+Ações no Plak          L7   MFIP  MFIP Em Andamento                               0 -> -- sem correspondência --
+Ações no Plak          L8   MFIP  Atrasada                                        0 -> -- sem correspondência --
+Ações no Plak          L9   MFIP  Postergada                                      0 -> -- sem correspondência --
+Ações no Plak          L11  MREC  MREC Em Andamento                               0 -> -- sem correspondência --
+Ações no Plak          L12  MREC  Atrasada                                        0 -> -- sem correspondência --
+Ações no Plak          L13  MREC  Postergada                                      0 -> -- sem correspondência --
+Ações no Plak          L15  MUPQ  MUPQ Em Andamento                               0 -> -- sem correspondência --
+Ações no Plak          L16  MUPQ  Atrasada                                        0 -> -- sem correspondência --
+Ações no Plak          L17  MUPQ  Postergada                                      0 -> -- sem correspondência --
+Ações no Plak          L19  TURN  TURN Em Andamento                               0 -> -- sem correspondência --
+Ações no Plak          L20  TURN  Atrasada                                        0 -> -- sem correspondência --
+Ações no Plak          L21  TURN  Postergada                                      0 -> -- sem correspondência --
+Desvio de ponto        L7   MFIP  MFIP Até 10 minutos 1.064                    1.53 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PELV'] (score 0, 5 cand.)
+Desvio de ponto        L8   MFIP  Entre 10 e 30 minutos 7.059                 13.63 -> 1d993a2c | Planejamento | Sum(Notas PM.Tempo aprovação) | ['LF ROTINA ELET/INST'] (score 0, 5 cand.)
+Desvio de ponto        L9   MFIP  Entre 31 minutos e 1 hora 9.129             11.41 -> 1d993a2c | Planejamento | Sum(Notas PM.Tempo Criação Ordem) | ['LF ROTINA ELET/INST', '25ELET', '005000101176', '2026-11-05T00:00:00'] (score 0, 5 cand.)
+Desvio de ponto        L10  MFIP  Entre 1 e 2 horas 80.105                   335.24 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2090776', 'Parada Corretiva Emergencial', 'Máquina de Papel - MP 28', 'OR30-34208PINV11452'] (score 0, 4 cand.)
+Desvio de ponto        L11  MFIP  Mais de 2 horas 720.662                    953.35 -> -- sem correspondência --
+Desvio de ponto        L14  MREC  MREC Até 10 minutos 0.148                    0.17 -> -- sem correspondência --
+Desvio de ponto        L15  MREC  Entre 10 e 30 minutos 2.431                  2.48 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PELV'] (score 0, 5 cand.)
+Desvio de ponto        L16  MREC  Entre 31 minutos e 1 hora 7.749             12.18 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['jan'] (score 0, 5 cand.)
+Desvio de ponto        L17  MREC  Entre 1 e 2 horas 22.861                    71.17 -> cdd0a06b | Fibras | PI - Medidas.PIValorLimInfCor | ['novembro'] (score 0, 5 cand.)
+Desvio de ponto        L18  MREC  Mais de 2 horas 223.189                    591.57 -> -- sem correspondência --
+Desvio de ponto        L21  MUPQ  MUPQ Até 10 minutos 1.181                    0.27 -> -- sem correspondência --
+Desvio de ponto        L22  MUPQ  Entre 10 e 30 minutos 7.174                  5.68 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PINT'] (score 0, 5 cand.)
+Desvio de ponto        L23  MUPQ  Entre 31 minutos e 1 hora 2.865              4.96 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['70SPLP'] (score 0, 5 cand.)
+Desvio de ponto        L24  MUPQ  Entre 1 e 2 horas 26.629                    83.84 -> cdd0a06b | Fibras | PBI Florestal.TPC Ponderado | ['novembro', '<15%'] (score 0, 3 cand.)
+Desvio de ponto        L25  MUPQ  Mais de 2 horas 31.802                     172.44 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-06-08T00:00:00', '10CALD', '001000274149', 'REPAR TRANSPORTADOR CAMINHÃO'] (score 0, 5 cand.)
+Desvio de ponto        L28  TURN  TURN Até 10 minutos 2.273                    9.68 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01ISOL'] (score 0, 5 cand.)
+Desvio de ponto        L29  TURN  Entre 10 e 30 minutos 10.575                 5.99 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PINT'] (score 0, 5 cand.)
+Desvio de ponto        L30  TURN  Entre 31 minutos e 1 hora 4.431              5.62 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PINT'] (score 0, 5 cand.)
+Desvio de ponto        L31  TURN  Entre 1 e 2 horas 252.084                  231.71 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-04-09T00:00:00', '20MECA', '001000248526', 'SUBSTITUIR BOMBA'] (score 0, 4 cand.)
+Desvio de ponto        L32  TURN  Mais de 2 horas 110.42                     237.54 -> de8aff30 | Disp Mês - Áreas com Metas v | Sum(V_OEE_APONTAMENTO_DIARIO_RESUMO.Duracao(min)) | ['2132292', 'Parada Corretiva Emergencial', 'Preparo de Madeira - L7', 'OR30-31410M7065'] (score 2, 5 cand.)
+Treinamentos           L7   MFIP  MFIP Requisito Legal                           51 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['setembro'] (score 0, 5 cand.)
+Treinamentos           L8   MFIP  Obrigatórios ENK                               19 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['julho'] (score 0, 5 cand.)
+Treinamentos           L9   MFIP  Demais Treinamentos                            74 -> cdd0a06b | Fibras | PI - Indicadores Formulas.PIUltimoValor | ['Euca II'] (score 0, 5 cand.)
+Treinamentos           L12  MREC  MREC Requisito Legal                            9 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['5. De 366 até 545'] (score 0, 5 cand.)
+Treinamentos           L13  MREC  Obrigatórios ENK                               11 -> 1d993a2c | Pendentes | Sum(Notas PM.CodRisco) | ['2025-08-18T00:00:00', '2025-09-01T00:00:00', '50ELET', '001000163469'] (score 0, 5 cand.)
+Treinamentos           L14  MREC  Demais Treinamentos                           104 -> cdd0a06b | Máquinas | #Medias_Total_Waste_Papeis.Desagregado | ['novembro'] (score 0, 1 cand.)
+Treinamentos           L17  MUPQ  MUPQ Requisito Legal                            9 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['5. De 366 até 545'] (score 0, 5 cand.)
+Treinamentos           L18  MUPQ  Obrigatórios ENK                               26 -> cdd0a06b | (inicial) | Data - dCalendario.Dia | ['White', '#009D57'] (score 0, 5 cand.)
+Treinamentos           L19  MUPQ  Demais Treinamentos                           299 -> -- sem correspondência --
+Treinamentos           L22  TURN  TURN Requisito Legal                           59 -> cdd0a06b | Fibras | PBI Florestal.TPC Ponderado | ['novembro', '<15%'] (score 0, 5 cand.)
+Treinamentos           L23  TURN  Obrigatórios ENK                               14 -> 1d993a2c | Pendentes | Sum(Notas PM.CodRisco) | ['2026-03-26T00:00:00', '20MECA', '001000242726', 'REVISAR SELO MECÂNICO'] (score 0, 5 cand.)
+Treinamentos           L24  TURN  Demais Treinamentos                           214 -> 1d993a2c | Pendentes | Sum(Notas PM.Dias em Aberto) | ['2026-04-27T00:00:00', '00FERR', '008000025097', 'CONSERTE PNEU'] (score 0, 5 cand.)
+Notas Pendentes        L7   MFIP  MFIP Notas pendente aprovação coordena          3 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['set'] (score 0, 5 cand.)
+Notas Pendentes        L8   MFIP  Notas pendente aprovação coordenação s         30 -> cdd0a06b | (inicial) | Data - dCalendario.Dia | ['White', '#009D57'] (score 0, 5 cand.)
+Notas Pendentes        L9   MFIP  Notas pendente aprovação Planejador             9 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['5. De 366 até 545'] (score 0, 5 cand.)
+Notas Pendentes        L12  MREC  MREC Notas pendente aprovação coordena         14 -> 1d993a2c | Pendentes | Sum(Notas PM.CodRisco) | ['2026-03-26T00:00:00', '20MECA', '001000242726', 'REVISAR SELO MECÂNICO'] (score 0, 5 cand.)
+Notas Pendentes        L13  MREC  Notas pendente aprovação coordenação s         15 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['agosto'] (score 0, 5 cand.)
+Notas Pendentes        L14  MREC  Notas pendente aprovação Planejador             0 -> -- sem correspondência --
+Notas Pendentes        L17  MUPQ  MUPQ Notas pendente aprovação coordena         12 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['jan'] (score 0, 5 cand.)
+Notas Pendentes        L18  MUPQ  Notas pendente aprovação coordenação s          0 -> -- sem correspondência --
+Notas Pendentes        L19  MUPQ  Notas pendente aprovação Planejador 1           2 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PELV'] (score 0, 5 cand.)
+Notas Pendentes        L22  TURN  TURN Notas pendente aprovação coordena          0 -> -- sem correspondência --
+Notas Pendentes        L23  TURN  Notas pendente aprovação coordenação s          0 -> -- sem correspondência --
+Notas Pendentes        L24  TURN  Notas pendente aprovação Planejador 19          4 -> 1d993a2c | Planejamento | Avg(Notas PM.Tempo Criação Ordem) | [] (score 0, 5 cand.)
+Histórico de equipamen L7   MFIP  MFIP Equipamentos em oficina 13                 4 -> 1d993a2c | Planejamento | Avg(Notas PM.Tempo Criação Ordem) | [] (score 0, 5 cand.)
+Histórico de equipamen L8   MFIP  Perdidos 42                                     2 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PELV'] (score 0, 5 cand.)
+Histórico de equipamen L11  MREC  MREC Equipamentos em oficina                    9 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['5. De 366 até 545'] (score 0, 5 cand.)
+Histórico de equipamen L12  MREC  Perdidos                                        1 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01TRAN'] (score 0, 5 cand.)
+Histórico de equipamen L15  MUPQ  MUPQ Equipamentos em oficina 5                  6 -> 1d993a2c | Aguardando Ordem | _Medida.Solicitações MII | ['01PINT'] (score 0, 5 cand.)
+Histórico de equipamen L16  MUPQ  Perdidos 23                                     8 -> 1d993a2c | Pendentes | _Medida.Pendentes | ['0-Extremamente Alta'] (score 0, 5 cand.)
+Histórico de equipamen L19  TURN  TURN Equipamentos em oficina                    0 -> -- sem correspondência --
+Histórico de equipamen L20  TURN  Perdidos                                        0 -> -- sem correspondência --
+Histórico de equipamen L21  TURN  Total                                           0 -> -- sem correspondência --
+RI                     L6   MFIP  MFIP Total 0.962                            0.995 -> de8aff30 | (inicial) | CountNonNull(Meta.Meta) | ['Caust. 1'] (score 0, 2 cand.)
+RI                     L7   MREC  MREC Total 0.976                           0.9975 -> -- sem correspondência --
+RI                     L8   MUPQ  MUPQ Total 0.949                           0.9925 -> -- sem correspondência --
+RI                     L9   TURNO TURNO Total 0.931                          0.9725 -> -- sem correspondência --

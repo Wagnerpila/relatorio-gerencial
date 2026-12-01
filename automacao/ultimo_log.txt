@@ -1,0 +1,10 @@
+[29/11/2026 13:23:32] Leitura dos Power BI do painel
+Semana de referência: NOV: 23/11 00:00 a 29/11 13:23
+Período gravado (acumulado do mês): NOV: 01/11 00:00 a 29/11 13:23
+[OK] Painel (NOV): extra 'Qualidade do registro de notas – Turno (MRC)': 10 tabela(s), print ok
+[OK] Painel (NOV): extra 'Retorno de Informação – notas sem RI': 2 tabela(s), print ok
+[OK] Painel (NOV): extra 'Matriz de Conhecimento – Status geral': 4 tabela(s), print ok
+[OK] Painel (NOV): extra 'Teste': 2 tabela(s), print ok
+Saída: C:\Users\wagte\AppData\Local\Temp\extras_gma_20261129_132332.tsv
+[29/11/2026 13:24:27] Painel: C:\Users\wagte\OneDrive - Klabin\Painel GMA 2026.html
+[29/11/2026 13:24:29] Painel: D:\CLIENTES E PROJETOS\Klabin\Relatório Gerencial Manutenção\automacao\painel\Painel GMA 2026.html

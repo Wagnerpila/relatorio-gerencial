@@ -1,0 +1,1106 @@
+{
+ "_leia": "Gerado por gerar_config.py. periodo por regra: 'mes_ate_fim_semana' (padrão: 01/mês até o fim do período do clique) | 'semana' (só a semana) | 'nenhum'.",
+ "conta_microsoft": "@klabin.com.br",
+ "relatorios": {
+  "disponibilidade": {
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/de8aff30-9710-471e-b114-114d345afd12/ReportSectionc6e8192c5ba94e05e602?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi",
+   "colunas_data": [
+    "Tabela Calendario.Data"
+   ]
+  },
+  "notas": {
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/1d993a2c-bcfc-40a8-a963-f0d1ce4fbb41/ReportSection?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi",
+   "colunas_data": [
+    "Calendario.Data"
+   ]
+  },
+  "pendentes_mii": {
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/c0020a3b-a4aa-4610-ac60-6d3388a91699/ReportSection85c70b13202035b161d0?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi",
+   "colunas_data": [
+    "V_PM_NOTA.DT_UPDATE"
+   ]
+  },
+  "acidentes": {
+   "url": "https://app.powerbi.com/groups/me/apps/effb76ae-9cfa-41ae-9f65-eccf37678b7a/reports/cdd0a06b-ea9d-4ea3-a572-e3501d4f8754/b37d2df06c0332bb0287?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  },
+  "plak": {
+   "url": "https://app.powerbi.com/groups/me/apps/222c6824-0a8d-4be7-9664-b90094551f30/reports/745360c7-6c38-4c6e-b0df-77f1fd402b26/2061b6b4c20c2b249da9?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  },
+  "desvio_ponto": {
+   "url": "https://app.powerbi.com/groups/me/apps/72a82398-1277-4cc8-b5d4-7d33c9ea6d7f/reports/db382e1c-b204-48c7-a354-6600e68244b2/b630e13004d242cedba5?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  },
+  "treinamentos": {
+   "url": "https://app.powerbi.com/groups/me/apps/dc48c730-9946-4f43-8afe-78db75033b55/reports/f127b85d-77e6-423a-a549-6942c5f44651/6ce67e35b0758000b6c0?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  },
+  "historico_equip": {
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/0c36eef5-1d4d-4d81-a4c9-d3ecdfcf2d96/ReportSection?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  }
+ },
+ "regras": [
+  {
+   "id": "disp_PMAD Comum",
+   "aba": "PMAD COMUM",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD Comum": 7
+   }
+  },
+  {
+   "id": "disp_PMAD L1",
+   "aba": "PMAD L1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L1": 8
+   }
+  },
+  {
+   "id": "disp_PMAD L2",
+   "aba": "PMAD L2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L2": 8
+   }
+  },
+  {
+   "id": "disp_PMAD L3",
+   "aba": "PMAD L3",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L3": 7
+   }
+  },
+  {
+   "id": "disp_PMAD L4",
+   "aba": "PMAD L4",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L4": 7
+   }
+  },
+  {
+   "id": "disp_PMAD L5",
+   "aba": "PMAD L5",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L5": 7
+   }
+  },
+  {
+   "id": "disp_PMAD L6",
+   "aba": "PMAD L6",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L6": 7
+   }
+  },
+  {
+   "id": "disp_PMAD L7",
+   "aba": "PMAD L7",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "PMAD L7": 7
+   }
+  },
+  {
+   "id": "disp_Dig. Euca",
+   "aba": "DIG. HW",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Dig. Euca": 7
+   }
+  },
+  {
+   "id": "disp_Dig. Pinus",
+   "aba": "DIG. SW",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Dig. Pinus": 7
+   }
+  },
+  {
+   "id": "disp_Branq. Euca",
+   "aba": "BRANQ. HW",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Branq. Euca": 7
+   }
+  },
+  {
+   "id": "disp_Branq. Pinus",
+   "aba": "BRANQ. SW",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Branq. Pinus": 7
+   }
+  },
+  {
+   "id": "disp_BCTMP",
+   "aba": "BCTMP",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "BCTMP": 7
+   }
+  },
+  {
+   "id": "disp_Dig 3",
+   "aba": "DIG. KRAFT1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Dig 3": 7
+   }
+  },
+  {
+   "id": "disp_L Kraft 1",
+   "aba": "L KRAFT1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "L Kraft 1": 7
+   }
+  },
+  {
+   "id": "disp_Dig 4",
+   "aba": "DIG. KRAFT2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Dig 4": 7
+   }
+  },
+  {
+   "id": "disp_L Kraft 2",
+   "aba": "L KRAFT2 ",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "L Kraft 2": 7
+   }
+  },
+  {
+   "id": "disp_Evap. 1",
+   "aba": "EVAP. 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Evap. 1": 7
+   }
+  },
+  {
+   "id": "disp_Evap. 2",
+   "aba": "EVAP. 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Evap. 2": 7
+   }
+  },
+  {
+   "id": "disp_CDR1",
+   "aba": "CDR 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "CDR1": 7
+   }
+  },
+  {
+   "id": "disp_CDR 2",
+   "aba": "CDR 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "CDR 2": 7
+   }
+  },
+  {
+   "id": "disp_Caust. 1",
+   "aba": "CAUST. 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Caust. 1": 7
+   }
+  },
+  {
+   "id": "disp_Caust. 2",
+   "aba": "CAUST. 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Caust. 2": 7
+   }
+  },
+  {
+   "id": "disp_Forno Cal 1",
+   "aba": "FORNO CAL 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Forno Cal 1": 7
+   }
+  },
+  {
+   "id": "disp_Forno Cal 2",
+   "aba": "FORNO CAL 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Forno Cal 2": 7
+   }
+  },
+  {
+   "id": "disp_Forno Cal 3",
+   "aba": "FORNO CAL 3",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Forno Cal 3": 7
+   }
+  },
+  {
+   "id": "disp_CDF1",
+   "aba": "CDF 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "CDF1": 7
+   }
+  },
+  {
+   "id": "disp_CDF 2",
+   "aba": "CDF 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "CDF 2": 7
+   }
+  },
+  {
+   "id": "disp_TG1",
+   "aba": "TG 1",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "TG1": 7
+   }
+  },
+  {
+   "id": "disp_TG2",
+   "aba": "TG 2",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "TG2": 7
+   }
+  },
+  {
+   "id": "disp_TG3",
+   "aba": "TG 3",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "TG3": 7
+   }
+  },
+  {
+   "id": "disp_ETA",
+   "aba": "ETA",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "ETA": 7
+   }
+  },
+  {
+   "id": "disp_ETE",
+   "aba": "ETE",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "ETE": 7
+   }
+  },
+  {
+   "id": "disp_Dioxido Cloro",
+   "aba": "Dióxido de Cloro",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Dioxido Cloro": 7
+   }
+  },
+  {
+   "id": "disp_Gaseificação",
+   "aba": "Gaseificação",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Gaseificação": 7
+   }
+  },
+  {
+   "id": "disp_Ac. Sulfurico",
+   "aba": "Ácido Sulfúrico",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Ac. Sulfurico": 7
+   }
+  },
+  {
+   "id": "disp_Sulfato",
+   "aba": "Sulfato de Potássio",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Sulfato": 7
+   }
+  },
+  {
+   "id": "disp_Tall Oil",
+   "aba": "Tall Oil",
+   "relatorio": "disponibilidade",
+   "visual": {
+    "campos_contem": [
+     "Maquina Abrev",
+     "Disponibilidade1"
+    ]
+   },
+   "extrair": {
+    "categoria": "Maquina Abrev",
+    "valor": "Disponibilidade1"
+   },
+   "destino": {
+    "Tall Oil": 7
+   }
+  },
+  {
+   "id": "notas_emitidas",
+   "aba": "Gestão Notas ",
+   "relatorio": "notas",
+   "visual": {
+    "campos_contem": [
+     "CTM.ÁREA",
+     "_Medida.Emitidas"
+    ]
+   },
+   "extrair": {
+    "categoria": "CTM.ÁREA",
+    "valor": "_Medida.Emitidas"
+   },
+   "destino": {
+    "MFIP+PMAD": 7,
+    "MREC": 11,
+    "MUPQ": 15,
+    "TURN": 19
+   }
+  },
+  {
+   "id": "notas_encerradas",
+   "aba": "Gestão Notas ",
+   "relatorio": "notas",
+   "visual": {
+    "campos_contem": [
+     "CTM.ÁREA",
+     "_Medida.Enc"
+    ]
+   },
+   "extrair": {
+    "categoria": "CTM.ÁREA",
+    "valor": "_Medida.Enc"
+   },
+   "destino": {
+    "MFIP+PMAD": 8,
+    "MREC": 12,
+    "MUPQ": 16,
+    "TURN": 20
+   }
+  },
+  {
+   "id": "pendentes_mii",
+   "aba": "Notas Pendentes",
+   "relatorio": "pendentes_mii",
+   "visual": {
+    "campos_contem": [
+     "CTM.Coordenação",
+     "DS_APROVADOR"
+    ]
+   },
+   "extrair": {
+    "modo": "contar",
+    "agrupar": [
+     "CTM.Coordenação",
+     "DS_APROVADOR"
+    ]
+   },
+   "destino": {
+    "MFIP|Coordenação Manutenção+PMAD|Coordenação Manutenção": 7,
+    "MFIP|Coordenação Solicitante+PMAD|Coordenação Solicitante": 8,
+    "MFIP|Planejador+PMAD|Planejador": 9,
+    "MREC|Coordenação Manutenção": 12,
+    "MREC|Coordenação Solicitante": 13,
+    "MREC|Planejador": 14,
+    "MUPQ|Coordenação Manutenção": 17,
+    "MUPQ|Coordenação Solicitante": 18,
+    "MUPQ|Planejador": 19,
+    "TURN|Coordenação Manutenção": 22,
+    "TURN|Coordenação Solicitante": 23,
+    "TURN|Planejador": 24
+   }
+  },
+  {
+   "id": "ocorrencias_disp",
+   "tipo": "ocorrencias_disponibilidade",
+   "aba": "(abas de máquinas)",
+   "relatorio": "disponibilidade"
+  },
+  {
+   "id": "acidentes",
+   "tipo": "acidentes",
+   "aba": "Acidentes",
+   "relatorio": "acidentes",
+   "substituir_mes": "MesAtual",
+   "linhas": {
+    "MFIP": [
+     7,
+     8
+    ],
+    "MREC": [
+     11,
+     12
+    ],
+    "MUPQ": [
+     15,
+     16
+    ],
+    "TURN": [
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "backlog_MFIP",
+   "aba": "Backlog",
+   "relatorio": "notas",
+   "pagina": "ReportSection254c0bee86bacb0c93e3",
+   "periodo": "nenhum",
+   "filtros": [
+    {
+     "coluna": "CTM.ÁREA",
+     "valores": [
+      "MFIP",
+      "PMAD"
+     ]
+    }
+   ],
+   "visual": {
+    "campos_contem": [
+     "Aging (Dias)",
+     "Pendentes"
+    ]
+   },
+   "extrair": {
+    "categoria": "Aging (Dias)",
+    "valor": "Pendentes",
+    "prefixo": true
+   },
+   "destino": {
+    "1.": 7,
+    "2.": 8,
+    "3.": 9,
+    "4.": 10,
+    "5.+6.+7.+8.+9.": 11
+   }
+  },
+  {
+   "id": "backlog_MREC",
+   "aba": "Backlog",
+   "relatorio": "notas",
+   "pagina": "ReportSection254c0bee86bacb0c93e3",
+   "periodo": "nenhum",
+   "filtros": [
+    {
+     "coluna": "CTM.ÁREA",
+     "valores": [
+      "MREC"
+     ]
+    }
+   ],
+   "visual": {
+    "campos_contem": [
+     "Aging (Dias)",
+     "Pendentes"
+    ]
+   },
+   "extrair": {
+    "categoria": "Aging (Dias)",
+    "valor": "Pendentes",
+    "prefixo": true
+   },
+   "destino": {
+    "1.": 14,
+    "2.": 15,
+    "3.": 16,
+    "4.": 17,
+    "5.+6.+7.+8.+9.": 18
+   }
+  },
+  {
+   "id": "backlog_MUPQ",
+   "aba": "Backlog",
+   "relatorio": "notas",
+   "pagina": "ReportSection254c0bee86bacb0c93e3",
+   "periodo": "nenhum",
+   "filtros": [
+    {
+     "coluna": "CTM.ÁREA",
+     "valores": [
+      "MUPQ"
+     ]
+    }
+   ],
+   "visual": {
+    "campos_contem": [
+     "Aging (Dias)",
+     "Pendentes"
+    ]
+   },
+   "extrair": {
+    "categoria": "Aging (Dias)",
+    "valor": "Pendentes",
+    "prefixo": true
+   },
+   "destino": {
+    "1.": 21,
+    "2.": 22,
+    "3.": 23,
+    "4.": 24,
+    "5.+6.+7.+8.+9.": 25
+   }
+  },
+  {
+   "id": "backlog_TURNO",
+   "aba": "Backlog",
+   "relatorio": "notas",
+   "pagina": "ReportSection254c0bee86bacb0c93e3",
+   "periodo": "nenhum",
+   "filtros": [
+    {
+     "coluna": "CTM.ÁREA",
+     "valores": [
+      "TURN"
+     ]
+    }
+   ],
+   "visual": {
+    "campos_contem": [
+     "Aging (Dias)",
+     "Pendentes"
+    ]
+   },
+   "extrair": {
+    "categoria": "Aging (Dias)",
+    "valor": "Pendentes",
+    "prefixo": true
+   },
+   "destino": {
+    "1.": 28,
+    "2.": 29,
+    "3.": 30,
+    "4.": 31,
+    "5.+6.+7.+8.+9.": 32
+   }
+  },
+  {
+   "id": "ri",
+   "tipo": "ri",
+   "aba": "RI",
+   "relatorio": "notas",
+   "pagina": "ReportSection1f5172003d0c10050d71",
+   "areas": [
+    {
+     "nome": "MFIP",
+     "valores": [
+      "MFIP",
+      "PMAD"
+     ],
+     "linha": 6
+    },
+    {
+     "nome": "MREC",
+     "valores": [
+      "MREC"
+     ],
+     "linha": 7
+    },
+    {
+     "nome": "MUPQ",
+     "valores": [
+      "MUPQ"
+     ],
+     "linha": 8
+    },
+    {
+     "nome": "TURN",
+     "valores": [
+      "TURN"
+     ],
+     "linha": 9
+    }
+   ]
+  },
+  {
+   "id": "pend_Horas Extras",
+   "aba": "Horas Extras",
+   "pendente": true,
+   "obs": "Não há dados de HE no Power BI de Notas nem nos demais relatórios mapeados. Informar a fonte (SAP/RH)."
+  },
+  {
+   "id": "pend_Custos Distr GMA",
+   "aba": "Custos Distr GMA",
+   "pendente": true,
+   "obs": "O Power BI de Notas não tem valores de custo. Informar o relatório de custos (Controladoria, contas 999)."
+  },
+  {
+   "id": "pend_Card's",
+   "aba": "Card's",
+   "pendente": true,
+   "obs": "Link é Power Apps (sem API de dados)."
+  },
+  {
+   "id": "pend_Ações no Plak",
+   "aba": "Ações no Plak",
+   "pendente": true,
+   "obs": "Relatório 'plak' acessível (fGenuPlak: status, responsável, unidade). Falta a regra responsável -> área GMA."
+  },
+  {
+   "id": "pend_Desvio de ponto",
+   "aba": "Desvio de ponto",
+   "pendente": true,
+   "obs": "Sem acesso nesta máquina (relatório Acompanhamento HEs PUMA). No PC do colaborador: rodar DESCOBRIR.bat e mapear.py."
+  },
+  {
+   "id": "pend_Treinamentos",
+   "aba": "Treinamentos",
+   "pendente": true,
+   "obs": "Relatório 'treinamentos' acessível (FluxoMatriz: tipo, unidade org., GAP). Falta a regra unidade org. -> área GMA e a contagem de pendentes."
+  },
+  {
+   "id": "pend_Histórico de equipamentos",
+   "aba": "Histórico de equipamentos",
+   "pendente": true,
+   "obs": "Relatório 'historico_equip' acessível. Falta definir quais indicadores entram na aba."
+  }
+ ],
+ "maquinas_disponibilidade": {
+  "_obs": "nome da máquina no Power BI -> aba (\"\" = ignorar). Vazio usa as regras padrão."
+ },
+ "disponibilidade_ignorar_classes": [],
+ "extras_painel": [
+  {
+   "id": "qualidade_registro_turno",
+   "nome": "Qualidade do registro de notas – Turno (MRC)",
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/18c3f44f-62dd-4b79-8200-e0f0ec23141a/07b389d212f995918476?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  },
+  {
+   "id": "ri_notas_sem_retorno",
+   "nome": "Retorno de Informação – notas sem RI",
+   "url": "https://app.powerbi.com/groups/me/apps/70be47bb-97e1-40ef-a1fe-36456ff6e56a/reports/1d993a2c-bcfc-40a8-a963-f0d1ce4fbb41/ReportSection1f5172003d0c10050d71?ctid=a2fda012-a924-4452-b67d-be71576f6506&experience=power-bi"
+  }
+ ],
+ "acidentes": {
+  "tipos": [
+   "ASA",
+   "PS",
+   "ACA"
+  ],
+  "_obs": "Área pelo início do comentário (ex.: 'CDR I - ...'). Sem área = não conta e aparece como VERIFICAR.",
+  "areas": {
+   "MFIP": [
+    "linha de fibras",
+    "fibras",
+    "digestor",
+    "branqueamento",
+    "bctmp",
+    "preparo de madeira",
+    "patio de madeira",
+    "pmad",
+    "picador"
+   ],
+   "MREC": [
+    "recuperacao",
+    "cdr",
+    "caldeira de recuperacao",
+    "evaporacao",
+    "caustificacao",
+    "forno de cal"
+   ],
+   "MUPQ": [
+    "utilidades",
+    "eta",
+    "ete",
+    "caldeira de forca",
+    "cdf",
+    "turbo gerador",
+    "tg",
+    "dioxido",
+    "acido sulfurico",
+    "gaseificacao",
+    "tall oil",
+    "sulfato",
+    "produtos quimicos"
+   ],
+   "TURN": [
+    "turno"
+   ]
+  }
+ }
+}

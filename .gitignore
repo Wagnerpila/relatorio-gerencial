@@ -1,0 +1,5 @@
+# Perfis de navegador: contêm cookies/tokens de sessão logada — nunca versionar
+automacao/perfil_navegador/
+automacao/perfil_navegador_chromium/
+__pycache__/
+*.pyc

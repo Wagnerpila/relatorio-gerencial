@@ -1,0 +1,9 @@
+[PowerApps - sem API de dados] ['Acidentes!A26'] https://apps.powerapps.com/play/e/default-a2fda012-a924-4452-b67d-be71576f6506/a/26854644-0352-42f6-b4f1-bb700126f3de?tenantId=a2fda012-a924-4452-b67d-be71576f6506&hint=5661f9b8-2bae-4429-b9b8-804e105040be&sourcetime=1763994146128
+[OK] cdd0a06b-ea9d-4ea3-a572-e3501d4f8754 paginas=5 consultas=5 abas=['Acidentes!B26']
+[OK] 1d993a2c-bcfc-40a8-a963-f0d1ce4fbb41 paginas=9 consultas=5 abas=['Gestão Notas !A26', 'Backlog!A41', 'Backlog!A45', 'RI!A11']
+[PowerApps - sem API de dados] ["Card's!A47"] https://apps.powerapps.com/play/e/default-a2fda012-a924-4452-b67d-be71576f6506/a/82675cd0-62a4-4a5f-a378-35b599fcb1f0?tenantId=a2fda012-a924-4452-b67d-be71576f6506&hint=3e9ff884-1e1e-41c1-ac50-ba09074e1ec0&hidenavbar=true&skipAppMetadata=true
+[OK] 745360c7-6c38-4c6e-b0df-77f1fd402b26 paginas=13 consultas=8 abas=['Ações no Plak!A26']
+[ERRO: Relatório não retornou dados (tempo esgotado).] db382e1c-b204-48c7-a354-6600e68244b2 paginas=0 consultas=0 abas=['Desvio de ponto!A41', 'Desvio de ponto!A43', 'Desvio de ponto!A44']
+[OK] f127b85d-77e6-423a-a549-6942c5f44651 paginas=8 consultas=1 abas=['Treinamentos!A31']
+[OK] c0020a3b-a4aa-4610-ac60-6d3388a91699 paginas=5 consultas=9 abas=['Notas Pendentes!A31']
+[OK] 0c36eef5-1d4d-4d81-a4c9-d3ecdfcf2d96 paginas=8 consultas=5 abas=['Histórico de equipamentos!A26']
